@@ -3,6 +3,7 @@ Welcome to the PokerMate wiki!
 # Use Case for MVP
 
 library for games engine - [Node Poker](https://github.com/mjhbell/node-poker/blob/master/lib/node-poker.js)
+[Spec for Game System](https://github.com/lukeandersen/pokermate/wiki/Game-system)
 
 
 ***
